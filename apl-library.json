@@ -1,0 +1,20 @@
+{
+  "name": "lines_of_work",
+  "package": "lines-of-work",
+  "version": "1.0.0",
+  "title": "مكتبة lines_of_work — مكتبة lines_of_work للغة APL للغة APL",
+  "description": "مكتبة lines_of_work للغة APL. كلمات عربية للغة APL تلف حزمة lines_of_work.",
+  "entry": "lines_of_work_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lines-of-work"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lines_of_work"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lines_of_work"
+}
